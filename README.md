@@ -18,4 +18,6 @@ APK'yı telefona atıp açın, "bilinmeyen kaynaklardan yükleme" iznini verin. 
 ## Google Play
 `app/deneme.keystore` yalnızca deneme içindir. Play için kendi imza anahtarınızı oluşturun ve AAB üretin.
 
+Hayvan sesleri: Freesound.org, CC0. Liste: `src/ses/KAYNAK.md`.
+
 Yazı tipi: Baloo 2, SIL Open Font License 1.1 (`src/font/LICENSE`).
