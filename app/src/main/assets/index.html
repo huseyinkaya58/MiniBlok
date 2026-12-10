@@ -24,7 +24,9 @@ svg{display:block}
 .ekran{position:absolute;inset:0;max-width:620px;margin:auto;display:flex;flex-direction:column}
 .yuv{width:60px;height:60px;border-radius:50%;flex:none}
 .yuv svg{width:32px;height:32px}
-#ev{align-items:center;padding:24px 20px 28px}
+#ev{align-items:center;padding:24px 20px 14px}
+#imza{margin:18px 0 0;font-size:16px;line-height:1.3;flex:none;text-align:center}
+#imza small{font-size:14px}
 h1{margin:0;font-size:clamp(40px,13vw,60px);line-height:1.1}
 #maskot{flex:1 1 0;min-height:0;width:100%;max-width:380px}
 #bOyna{width:132px;height:132px;border-radius:50%;background:var(--mercan);box-shadow:0 8px 0 var(--mk);margin:8px 0 34px;flex:none}
@@ -62,6 +64,7 @@ h1{margin:0;font-size:clamp(40px,13vw,60px);line-height:1.1}
   <svg id="maskot" viewBox="0 0 300 250" aria-hidden="true"></svg>
   <button id="bOyna" aria-label="Oyna"><svg viewBox="0 0 24 24"><path d="M6 4.5v15L19 12z" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/></svg></button>
   <div class="alt"><button class="yuv" id="bHayvan" aria-label="Arkadaşlarım"></button><button class="yuv" id="bSes"></button></div>
+  <p id="imza">2026 © Defne Kaya<br><small>Tüm hakları saklıdır</small></p>
 </section>
 
 <section class="ekran" id="dolap" hidden>
